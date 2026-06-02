@@ -1,0 +1,6 @@
+[submodule "company_manager"]
+	path = company_manager
+	url = https://github.com/LaLunaInSky/company_manager
+[submodule "gerador_de_senha"]
+	path = gerador_de_senha
+	url = https://github.com/LaLunaInSky/gerador_de_senha
